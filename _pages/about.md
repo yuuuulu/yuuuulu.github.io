@@ -31,6 +31,39 @@ My current interests include:
 
 - **Bayesian Statistics:** Bayesian modeling, conjugate prior distributions, posterior estimation, Bayesian regularization, and computational optimization for generalized linear models.
 
+<h2>Publications</h2>
+
+<div style="display:grid;gap:1rem;margin:1rem 0 2rem">
+
+  <div style="border:1px solid #dbe3ed;border-radius:14px;padding:1.3rem;box-shadow:0 2px 5px #0000000d">
+    <span style="background:#e7f0fb;color:#00549e;padding:5px 10px;border-radius:8px">2026</span>
+    <h3 style="margin:.7rem 0">
+      <a href="https://arxiv.org/abs/2603.07656">Group-Sparse Smoothing for Longitudinal Models with Time-Varying Coefficients</a>
+    </h3>
+    <p><strong>Y Lu</strong>, T Zhang, Y Wang, M Ran</p>
+    <p><em>Minor Revision at Statistical Theory and Related Fields</em></p>
+  </div>
+
+  <div style="border:1px solid #dbe3ed;border-radius:14px;padding:1.3rem;box-shadow:0 2px 5px #0000000d">
+    <span style="background:#e7f0fb;color:#00549e;padding:5px 10px;border-radius:8px">2026</span>
+    <h3 style="margin:.7rem 0">
+      <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7329481">Role of Metabolic Profiles in Association Between Urban Heat Island and Neurological Disease Risk: A Study of 220,680 UK Adults</a>
+    </h3>
+    <p>J Zhao, <strong>Y Lu</strong>, Y Bao, Y Ling, S Gu, Y Li, J Ran, M He, H Sun</p>
+    <p><em>Co-First Author; Under Review</em></p>
+  </div>
+
+  <div style="border:1px solid #dbe3ed;border-radius:14px;padding:1.3rem;box-shadow:0 2px 5px #0000000d">
+    <span style="background:#e7f0fb;color:#00549e;padding:5px 10px;border-radius:8px">2025</span>
+    <h3 style="margin:.7rem 0">
+      TB-DeepSeek-Agent: A Large Language Model for Tuberculosis Incidence Prediction with Web-Based Automatic Report
+    </h3>
+    <p>M Chen, <strong>Y Lu</strong>, T Li</p>
+    <p><em>Conference Paper</em></p>
+  </div>
+
+</div>
+
 # <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjJ5dmhkZXN3bTVzMWZybml6ZjBsZ3F1MnBmbHZkbnNmNDVrYm53aiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/b4UHeUnzarvUnjl0fg/giphy.gif" alt="Waving animated character" width="80" style="vertical-align:middle"> 𝙷𝚒! 𝙸' m Yu Lu -- 卢钰
 
 🌱 I am a thorough follower of Thomas Bayes, Pierre-Simon Laplace, Frank Ramsey, and Bruno de Finetti. I am exploring the direction of statistics that I most enjoy.
