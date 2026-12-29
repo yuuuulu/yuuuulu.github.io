@@ -18,7 +18,6 @@ latest_posts:
     <p style="font-size:.9rem;color:var(--global-text-color-light);margin:0">Applied Statistics (Biostatistics), Xi'an Jiaotong-Liverpool University</p></div>
   <figure style="flex:0 1 400px;max-width:100%;margin:0">{% include biostatistics_toast.liquid %}</figure>
 </div>
-
 My research interests lie in statistical inference and statistical learning in the computer age, motivated by questions arising in clinical trials, epidemiology, and precision medicine. I am particularly drawn to the interplay between flexible computational methods and the theoretical principles that make their conclusions reliable and explainable. My goal is to develop robust, interpretable statistical and AI methods that support reliable and transparent clinical decision-making. <strong>At a time when black-box AI poses significant risks in healthcare, I believe this is precisely where biostatistics can lead.</strong>
 
 My current interests include:
@@ -29,7 +28,7 @@ My current interests include:
 
 - **Causal inference and precision medicine:** Counterfactual reasoning and identification, heterogeneous treatment effects, and individualized treatment decisions.
 
-- **Bayesian Statistics:**
+- **Bayesian Statistics:**  Bayesian regularization, and computational optimization for generalized linear models.
 
 <h2>Publications</h2>
 
@@ -66,22 +65,12 @@ My current interests include:
 
 # <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjJ5dmhkZXN3bTVzMWZybml6ZjBsZ3F1MnBmbHZkbnNmNDVrYm53aiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/b4UHeUnzarvUnjl0fg/giphy.gif" alt="Waving animated character" width="80" style="vertical-align:middle"> 𝙷𝚒! 𝙸' m Yu Lu -- 卢钰
 
-🌱 I am a thorough follower of Thomas Bayes, Pierre-Simon Laplace, Frank Ramsey, and Bruno de Finetti. I am exploring the direction of statistics that I most enjoy.
-
 I enjoy running simulation since at this time I could stand on the perspective of the god and only god knows the real equation and the real population. Luckily, probability and statistics help human beings to approximate that.
 
 <p style="text-align:center"><img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdWhsM2N0dmFtYjE0eWJmMHcxczVsOG54djhhdHUwdm9pZWRiNml6cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/CTX0ivSQbI78A/giphy.gif" alt="Animated scene about technology" width="200"></p>
 
-Good statisticians could even intuitively guess the result of the simulation. Anyway, Prof. Persi Diaconis said that "computer simulation is replacing theorems" but the question is "how do you tell the computer to shuffle cards, which is totally the meaning of the charismatic probability and mathematics"
+Good statisticians could even intuitively guess the result of the simulation. Anyway, Prof. Persi Diaconis said that "computer simulation is replacing theorems" but the question is "how do you tell the computer to shuffle cards, which is totally the meaning of the charismatic probability and mathematics". <strong>With passion, perseverance, and awe, pursue refined taste and broader vision. Let not bias weigh heavily in the prior; let the love of the work prevail.</strong>
 
 I really enjoy chatting with people about math knowledge, reading good books about stat. and prob. But only enjoying is totally not enough---"We want something more than mere theory and preaching now, though." ---Sherlock Holmes 我们不能坐而论道，必须有所作为。
 
 ### *Let's enjoy the world by statistics, analysis, equations, a pounding heart and a burning soul!*
-
-## Contact Information
-
-| | |
-|---|---|
-| XJTLU | Applied Statistics (Biostatistics) |
-| Department of Mathematics and Physics | Xi'an Jiaotong-Liverpool University |
-| Email | [yuelyulu5206@gmail.com](mailto:yuelyulu5206@gmail.com) |
