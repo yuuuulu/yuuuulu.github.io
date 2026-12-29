@@ -19,17 +19,17 @@ latest_posts:
   <figure style="flex:0 1 400px;max-width:100%;margin:0">{% include biostatistics_toast.liquid %}</figure>
 </div>
 
-My research interests lie in statistical inference and statistical learning in the computer age, motivated by questions arising in clinical trials, epidemiology, and precision medicine. I am particularly drawn to the interplay between flexible computational methods and the theoretical principles that make their conclusions reliable and explainable. My goal is to develop robust, interpretable statistical and AI methods that support reliable and transparent clinical decision-making. At a time when black-box AI poses significant risks in healthcare, I believe this is precisely where biostatistics can lead.
+My research interests lie in statistical inference and statistical learning in the computer age, motivated by questions arising in clinical trials, epidemiology, and precision medicine. I am particularly drawn to the interplay between flexible computational methods and the theoretical principles that make their conclusions reliable and explainable. My goal is to develop robust, interpretable statistical and AI methods that support reliable and transparent clinical decision-making. <strong>At a time when black-box AI poses significant risks in healthcare, I believe this is precisely where biostatistics can lead.</strong>
 
 My current interests include:
 
-- **Survival and longitudinal analysis:** Inference for censored and repeated-measures data and time-varying effects. I am interested in developing methods to mitigate the impacts of model misspecification on estimation, statistical power, and interpretation, with a particular focus on nonparametric approaches.
+- **Reinforcement learning and dynamic treatment regimen:** Adaptive and sequential decision-making for treatment assignment and dosing, with attention to policy evaluation and honest inference under adaptive designs.
 
-- **Statistical learning and structured regularization:** Sparse and high-dimensional methods that exploit scientifically meaningful structure. I hope to study the relationship between structural selection, estimation, and valid inference.
+- **Trustworthy AI:** Interpretable, calibrated and uncertainty-aware models, together with robustness and validation theory for safety-critical clinical use.
 
-- **Causal inference and precision medicine:** Counterfactual reasoning, identification, heterogeneous treatment effects, and individualized treatment decisions. I am especially interested in causal questions within randomized trials, including treatment switching and other intercurrent events, as well as covariate adjustment (originated from the causal inference literature) for more efficient treatment-effect estimation.
+- **Causal inference and precision medicine:** Counterfactual reasoning and identification, heterogeneous treatment effects, and individualized treatment decisions.
 
-- **Bayesian Statistics:** Bayesian modeling, conjugate prior distributions, posterior estimation, Bayesian regularization, and computational optimization for generalized linear models.
+- **Bayesian Statistics:**
 
 <h2>Publications</h2>
 
@@ -84,7 +84,4 @@ I really enjoy chatting with people about math knowledge, reading good books abo
 |---|---|
 | XJTLU | Applied Statistics (Biostatistics) |
 | Department of Mathematics and Physics | Xi'an Jiaotong-Liverpool University |
-| Suzhou, Jiangsu, China | Hometown: Shijiazhuang, Hebei |
 | Email | [yuelyulu5206@gmail.com](mailto:yuelyulu5206@gmail.com) |
-
-![Home illustration]({{ '/assets/img/legacy/dd18f2c44c78cde66a8a30479395ffb.webp' | relative_url }})
